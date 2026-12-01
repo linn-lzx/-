@@ -1,0 +1,17 @@
+[
+  {
+    "算法": "LightGBM",
+    "Top10特征重要性": {
+      "pdays": 325,
+      "cons_price_index": 321,
+      "age": 309,
+      "lending_rate3m": 304,
+      "nr_employed": 303,
+      "cons_conf_index": 269,
+      "campaign": 180,
+      "emp_var_rate": 91,
+      "previous": 62,
+      "month_may": 39
+    }
+  }
+]
