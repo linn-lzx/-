@@ -1,0 +1,37 @@
+[
+  {
+    "算法": "逻辑回归",
+    "迭代次数": 30,
+    "说明": "默认数据下L1/C无正则化调整"
+  },
+  {
+    "算法": "决策树",
+    "Top10特征重要性": {
+      "pdays": 0.1024,
+      "age": 0.0847,
+      "nr_employed": 0.0821,
+      "emp_var_rate": 0.0788,
+      "cons_price_index": 0.0786,
+      "lending_rate3m": 0.0765,
+      "campaign": 0.0736,
+      "cons_conf_index": 0.0728,
+      "month_may": 0.0472,
+      "month_apr": 0.0246
+    }
+  },
+  {
+    "算法": "随机森林",
+    "Top10特征重要性": {
+      "pdays": 0.0918,
+      "lending_rate3m": 0.0818,
+      "age": 0.0818,
+      "cons_conf_index": 0.0741,
+      "cons_price_index": 0.0686,
+      "nr_employed": 0.0682,
+      "emp_var_rate": 0.0625,
+      "campaign": 0.0543,
+      "previous": 0.025,
+      "month_may": 0.0147
+    }
+  }
+]

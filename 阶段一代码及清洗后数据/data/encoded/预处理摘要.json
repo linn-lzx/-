@@ -1,0 +1,180 @@
+{
+  "split": {
+    "train_rows": 18000,
+    "validation_rows": 4500,
+    "validation_fraction": 0.2,
+    "stratified": true,
+    "random_state": 42,
+    "train_label_counts": {
+      "no": 15638,
+      "yes": 2362
+    },
+    "validation_label_counts": {
+      "no": 3910,
+      "yes": 590
+    }
+  },
+  "categorical_columns_one_hot_encoded": [
+    "job",
+    "marital",
+    "education",
+    "default",
+    "housing",
+    "loan",
+    "contact",
+    "month",
+    "day_of_week",
+    "poutcome"
+  ],
+  "categories_fit_on_training_partition_only": {
+    "job": [
+      "admin.",
+      "blue-collar",
+      "entrepreneur",
+      "housemaid",
+      "management",
+      "retired",
+      "self-employed",
+      "services",
+      "student",
+      "technician",
+      "unemployed",
+      "unknown"
+    ],
+    "marital": [
+      "divorced",
+      "married",
+      "single",
+      "unknown"
+    ],
+    "education": [
+      "basic.4y",
+      "basic.6y",
+      "basic.9y",
+      "high.school",
+      "illiterate",
+      "professional.course",
+      "university.degree",
+      "unknown"
+    ],
+    "default": [
+      "no",
+      "unknown",
+      "yes"
+    ],
+    "housing": [
+      "no",
+      "unknown",
+      "yes"
+    ],
+    "loan": [
+      "no",
+      "unknown",
+      "yes"
+    ],
+    "contact": [
+      "cellular",
+      "telephone"
+    ],
+    "month": [
+      "apr",
+      "aug",
+      "dec",
+      "jul",
+      "jun",
+      "mar",
+      "may",
+      "nov",
+      "oct",
+      "sep"
+    ],
+    "day_of_week": [
+      "fri",
+      "mon",
+      "thu",
+      "tue",
+      "wed"
+    ],
+    "poutcome": [
+      "failure",
+      "nonexistent",
+      "success"
+    ]
+  },
+  "numeric_columns_zscore_scaled": [
+    "age",
+    "campaign",
+    "pdays",
+    "previous",
+    "emp_var_rate",
+    "cons_price_index",
+    "cons_conf_index",
+    "lending_rate3m",
+    "nr_employed"
+  ],
+  "zscore_fit_on_training_partition_only": {
+    "age": {
+      "mean": 40.37144444444444,
+      "scale": 12.086177877698063
+    },
+    "campaign": {
+      "mean": 3.411111111111111,
+      "scale": 7.34070757177542
+    },
+    "pdays": {
+      "mean": 775.1663333333333,
+      "scale": 325.9440863773008
+    },
+    "previous": {
+      "mean": 1.3198333333333334,
+      "scale": 1.9244583581419012
+    },
+    "emp_var_rate": {
+      "mean": 0.07879444444444443,
+      "scale": 1.5762496953818446
+    },
+    "cons_price_index": {
+      "mean": 93.56178555555556,
+      "scale": 2.8073536709886735
+    },
+    "cons_conf_index": {
+      "mean": -39.888667777777776,
+      "scale": 5.812087927822454
+    },
+    "lending_rate3m": {
+      "mean": 3.302262222222222,
+      "scale": 1.6114236301121907
+    },
+    "nr_employed": {
+      "mean": 5136.792987777778,
+      "scale": 170.44102776377872
+    }
+  },
+  "unseen_validation_categories": {
+    "job": [],
+    "marital": [],
+    "education": [],
+    "default": [],
+    "housing": [],
+    "loan": [],
+    "contact": [],
+    "month": [],
+    "day_of_week": [],
+    "poutcome": []
+  },
+  "unseen_test_categories": {
+    "job": [],
+    "marital": [],
+    "education": [],
+    "default": [],
+    "housing": [],
+    "loan": [],
+    "contact": [],
+    "month": [],
+    "day_of_week": [],
+    "poutcome": []
+  },
+  "feature_count_after_one_hot": 62,
+  "outputs": "ohe_unscaled适合树模型；ohe_zscore适合逻辑回归/KNN/SVM等需尺度统一的模型。",
+  "note": "两组文件是同一分层划分和同一训练集拟合的编码版本；后续比较模型需使用同一划分。朴素贝叶斯使用哪个版本需由建模代码确认。"
+}

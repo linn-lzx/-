@@ -1,0 +1,103 @@
+{
+  "quality_check_before_cleaning": {
+    "train": {
+      "rows": 22500,
+      "columns": 22,
+      "missing_by_column": {
+        "id": 0,
+        "age": 0,
+        "job": 0,
+        "marital": 0,
+        "education": 0,
+        "default": 0,
+        "housing": 0,
+        "loan": 0,
+        "contact": 0,
+        "month": 0,
+        "day_of_week": 0,
+        "duration": 0,
+        "campaign": 0,
+        "pdays": 0,
+        "previous": 0,
+        "poutcome": 0,
+        "emp_var_rate": 0,
+        "cons_price_index": 0,
+        "cons_conf_index": 0,
+        "lending_rate3m": 0,
+        "nr_employed": 0,
+        "subscribe": 0
+      },
+      "duplicate_rows": 0,
+      "id_unique": true
+    },
+    "test": {
+      "rows": 7500,
+      "columns": 21,
+      "missing_by_column": {
+        "id": 0,
+        "age": 0,
+        "job": 0,
+        "marital": 0,
+        "education": 0,
+        "default": 0,
+        "housing": 0,
+        "loan": 0,
+        "contact": 0,
+        "month": 0,
+        "day_of_week": 0,
+        "duration": 0,
+        "campaign": 0,
+        "pdays": 0,
+        "previous": 0,
+        "poutcome": 0,
+        "emp_var_rate": 0,
+        "cons_price_index": 0,
+        "cons_conf_index": 0,
+        "lending_rate3m": 0,
+        "nr_employed": 0
+      },
+      "duplicate_rows": 0,
+      "id_unique": true
+    }
+  },
+  "training_target_counts": {
+    "no": 19548,
+    "yes": 2952
+  },
+  "training_target_ratios": {
+    "no": 0.8688,
+    "yes": 0.1312
+  },
+  "cleaning_actions": {
+    "missing_values": "检查后按列报告；当前无常规空值，因此不填补",
+    "unknown": "保留为独立类别，不当作空值",
+    "duplicates": "检查并删除完全重复行；不按id去重",
+    "id": "从正式模型特征中剔除",
+    "duration": "因拨号前不可获得，从正式模型特征中剔除",
+    "outliers": "用IQR标记并报告，不自动删除；需结合业务判断",
+    "encoding_scaling": "由preprocess_stage1.py在训练/验证划分后拟合编码与标准化参数"
+  },
+  "formal_feature_count": 19,
+  "formal_feature_columns": [
+    "age",
+    "job",
+    "marital",
+    "education",
+    "default",
+    "housing",
+    "loan",
+    "contact",
+    "month",
+    "day_of_week",
+    "campaign",
+    "pdays",
+    "previous",
+    "poutcome",
+    "emp_var_rate",
+    "cons_price_index",
+    "cons_conf_index",
+    "lending_rate3m",
+    "nr_employed"
+  ],
+  "output_dir": "D:\\2026机器学习\\期末项目阶段一\\数据清洗结果_提交材料\\results\\eda"
+}
